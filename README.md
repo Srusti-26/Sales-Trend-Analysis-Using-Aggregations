@@ -10,7 +10,7 @@ This task demonstrates data wrangling, time-based grouping, and trend analysis s
 ---
 
 ## Project Structure
-
+```text
 Sales-Trend-Analysis-Using-Aggregations/
 │
 ├── dataset/                     – Raw datasets used for analysis
@@ -23,7 +23,7 @@ Sales-Trend-Analysis-Using-Aggregations/
 ├── yearly\_summary.csv           – Year-over-year summary
 ├── sales\_analysis.sql           – Main SQL script
 └── README.txt                   – Project documentation
-
+```
 ---
 
 ## Tools & Technologies
