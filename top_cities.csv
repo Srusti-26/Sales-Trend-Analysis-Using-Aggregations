@@ -1,0 +1,9 @@
+    city    | total_orders 
+------------+--------------
+ Indore     |           71
+ Mumbai     |           67
+ Chandigarh |           30
+ Pune       |           27
+ Delhi      |           24
+(5 rows)
+

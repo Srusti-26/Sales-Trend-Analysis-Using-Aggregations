@@ -1,0 +1,184 @@
+       state       | month_year | order_volume 
+-------------------+------------+--------------
+ Andhra Pradesh    | 2018-01    |            4
+ Andhra Pradesh    | 2018-02    |            1
+ Andhra Pradesh    | 2018-03    |            1
+ Andhra Pradesh    | 2018-04    |            1
+ Andhra Pradesh    | 2018-05    |            1
+ Andhra Pradesh    | 2018-08    |            1
+ Andhra Pradesh    | 2018-09    |            1
+ Andhra Pradesh    | 2018-10    |            3
+ Andhra Pradesh    | 2018-11    |            2
+ Bihar             | 2018-01    |            1
+ Bihar             | 2018-02    |            3
+ Bihar             | 2018-03    |            2
+ Bihar             | 2018-04    |            2
+ Bihar             | 2018-05    |            2
+ Bihar             | 2018-06    |            1
+ Bihar             | 2018-08    |            1
+ Bihar             | 2018-09    |            2
+ Bihar             | 2018-10    |            1
+ Bihar             | 2018-11    |            1
+ Delhi             | 2018-01    |            6
+ Delhi             | 2018-02    |           10
+ Delhi             | 2018-12    |            8
+ Goa               | 2018-01    |            1
+ Goa               | 2018-02    |            1
+ Goa               | 2018-03    |            3
+ Goa               | 2018-04    |            2
+ Goa               | 2018-05    |            2
+ Goa               | 2018-07    |            1
+ Goa               | 2018-08    |            2
+ Goa               | 2018-11    |            2
+ Gujarat           | 2018-01    |            6
+ Gujarat           | 2018-02    |            2
+ Gujarat           | 2018-03    |            2
+ Gujarat           | 2018-04    |            2
+ Gujarat           | 2018-05    |            1
+ Gujarat           | 2018-08    |            2
+ Gujarat           | 2018-09    |            1
+ Gujarat           | 2018-10    |            2
+ Gujarat           | 2018-11    |            4
+ Gujarat           | 2018-12    |            5
+ Haryana           | 2018-01    |            1
+ Haryana           | 2018-02    |            2
+ Haryana           | 2018-03    |            2
+ Haryana           | 2018-04    |            2
+ Haryana           | 2018-05    |            2
+ Haryana           | 2018-07    |            1
+ Haryana           | 2018-08    |            1
+ Haryana           | 2018-09    |            1
+ Haryana           | 2018-10    |            1
+ Haryana           | 2018-11    |            1
+ Himachal Pradesh  | 2018-01    |            1
+ Himachal Pradesh  | 2018-02    |            2
+ Himachal Pradesh  | 2018-03    |            1
+ Himachal Pradesh  | 2018-04    |            2
+ Himachal Pradesh  | 2018-05    |            1
+ Himachal Pradesh  | 2018-06    |            1
+ Himachal Pradesh  | 2018-07    |            1
+ Himachal Pradesh  | 2018-08    |            1
+ Himachal Pradesh  | 2018-09    |            1
+ Himachal Pradesh  | 2018-10    |            1
+ Himachal Pradesh  | 2018-11    |            2
+ Jammu and Kashmir | 2018-02    |            3
+ Jammu and Kashmir | 2018-03    |            4
+ Jammu and Kashmir | 2018-04    |            3
+ Jammu and Kashmir | 2018-05    |            1
+ Jammu and Kashmir | 2018-06    |            1
+ Jammu and Kashmir | 2018-07    |            1
+ Jammu and Kashmir | 2018-09    |            1
+ Karnataka         | 2018-02    |            3
+ Karnataka         | 2018-03    |            4
+ Karnataka         | 2018-04    |            3
+ Karnataka         | 2018-05    |            1
+ Karnataka         | 2018-06    |            2
+ Karnataka         | 2018-07    |            2
+ Karnataka         | 2018-09    |            1
+ Karnataka         | 2018-10    |            3
+ Karnataka         | 2018-12    |            1
+ Kerala            | 2018-01    |            1
+ Kerala            | 2018-02    |            2
+ Kerala            | 2018-03    |            2
+ Kerala            | 2018-04    |            2
+ Kerala            | 2018-05    |            2
+ Kerala            | 2018-06    |            1
+ Kerala            | 2018-08    |            1
+ Kerala            | 2018-09    |            2
+ Kerala            | 2018-10    |            1
+ Kerala            | 2018-11    |            2
+ Madhya Pradesh    | 2018-01    |           10
+ Madhya Pradesh    | 2018-02    |            5
+ Madhya Pradesh    | 2018-03    |            9
+ Madhya Pradesh    | 2018-04    |            5
+ Madhya Pradesh    | 2018-05    |            6
+ Madhya Pradesh    | 2018-06    |           10
+ Madhya Pradesh    | 2018-07    |            8
+ Madhya Pradesh    | 2018-08    |            8
+ Madhya Pradesh    | 2018-09    |            5
+ Madhya Pradesh    | 2018-10    |           12
+ Madhya Pradesh    | 2018-11    |            8
+ Madhya Pradesh    | 2018-12    |            7
+ Maharashtra       | 2018-01    |           12
+ Maharashtra       | 2018-02    |            4
+ Maharashtra       | 2018-03    |           10
+ Maharashtra       | 2018-04    |            6
+ Maharashtra       | 2018-05    |            5
+ Maharashtra       | 2018-06    |            8
+ Maharashtra       | 2018-07    |            8
+ Maharashtra       | 2018-08    |            6
+ Maharashtra       | 2018-09    |            7
+ Maharashtra       | 2018-10    |           11
+ Maharashtra       | 2018-11    |           10
+ Maharashtra       | 2018-12    |            7
+ Nagaland          | 2018-01    |            2
+ Nagaland          | 2018-02    |            1
+ Nagaland          | 2018-03    |            3
+ Nagaland          | 2018-04    |            2
+ Nagaland          | 2018-05    |            2
+ Nagaland          | 2018-07    |            1
+ Nagaland          | 2018-08    |            1
+ Nagaland          | 2018-10    |            1
+ Nagaland          | 2018-11    |            2
+ Punjab            | 2018-01    |            4
+ Punjab            | 2018-02    |            2
+ Punjab            | 2018-03    |            2
+ Punjab            | 2018-04    |            2
+ Punjab            | 2018-05    |            2
+ Punjab            | 2018-07    |            1
+ Punjab            | 2018-08    |            1
+ Punjab            | 2018-09    |            1
+ Punjab            | 2018-10    |            2
+ Punjab            | 2018-11    |            3
+ Punjab            | 2018-12    |            5
+ Rajasthan         | 2018-01    |            5
+ Rajasthan         | 2018-02    |            5
+ Rajasthan         | 2018-03    |            4
+ Rajasthan         | 2018-04    |            3
+ Rajasthan         | 2018-05    |            1
+ Rajasthan         | 2018-06    |            2
+ Rajasthan         | 2018-07    |            2
+ Rajasthan         | 2018-08    |            2
+ Rajasthan         | 2018-09    |            1
+ Rajasthan         | 2018-10    |            1
+ Rajasthan         | 2018-11    |            3
+ Rajasthan         | 2018-12    |            3
+ Sikkim            | 2018-01    |            1
+ Sikkim            | 2018-02    |            1
+ Sikkim            | 2018-03    |            2
+ Sikkim            | 2018-04    |            2
+ Sikkim            | 2018-05    |            1
+ Sikkim            | 2018-08    |            1
+ Sikkim            | 2018-09    |            1
+ Sikkim            | 2018-10    |            1
+ Sikkim            | 2018-11    |            2
+ Tamil Nadu        | 2018-02    |            2
+ Tamil Nadu        | 2018-03    |            1
+ Tamil Nadu        | 2018-04    |            1
+ Tamil Nadu        | 2018-06    |            1
+ Tamil Nadu        | 2018-07    |            1
+ Tamil Nadu        | 2018-09    |            1
+ Tamil Nadu        | 2018-11    |            1
+ Uttar Pradesh     | 2018-01    |            3
+ Uttar Pradesh     | 2018-02    |            2
+ Uttar Pradesh     | 2018-03    |            2
+ Uttar Pradesh     | 2018-04    |            1
+ Uttar Pradesh     | 2018-06    |            1
+ Uttar Pradesh     | 2018-07    |            2
+ Uttar Pradesh     | 2018-08    |            2
+ Uttar Pradesh     | 2018-09    |            3
+ Uttar Pradesh     | 2018-10    |            1
+ Uttar Pradesh     | 2018-11    |            3
+ Uttar Pradesh     | 2018-12    |            5
+ West Bengal       | 2018-01    |            3
+ West Bengal       | 2018-02    |            3
+ West Bengal       | 2018-03    |            4
+ West Bengal       | 2018-04    |            3
+ West Bengal       | 2018-05    |            1
+ West Bengal       | 2018-06    |            2
+ West Bengal       | 2018-07    |            2
+ West Bengal       | 2018-08    |            1
+ West Bengal       | 2018-09    |            1
+ West Bengal       | 2018-10    |            2
+(180 rows)
+
